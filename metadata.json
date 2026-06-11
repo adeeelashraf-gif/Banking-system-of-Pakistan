@@ -1,0 +1,6 @@
+{
+  "name": "Forex Regulations Chatbot",
+  "description": "An interactive chatbot to learn from the Foreign Exchange Manual of Pakistan and State Bank of Pakistan (SBP) website. It provides real-time compliance clarifications and transactional procedure advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
